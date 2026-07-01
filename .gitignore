@@ -1,0 +1,13 @@
+# Dataset Files
+*.npy
+*.csv
+
+# Compiled ONNX Models
+*.onnx
+*.onnx.data
+
+# Python Cache & Temp Files
+__pycache__/
+*.pyc
+tempCodeRunnerFile*
+.DS_Store
